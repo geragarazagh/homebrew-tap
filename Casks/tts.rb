@@ -1,6 +1,6 @@
 cask "tts" do
-  version "0.9"
-  sha256 "0fb0bac9aab873b9a8d146d09c87134d0c195a9a95ee9e8aad0cba00c998a202"
+  version "0.10"
+  sha256 "392d2f73b435145a0176eb26b5608969adc610cde45a7e15f042da22d50484fd"
 
   url "https://github.com/geragarazagh/tts/releases/download/v#{version}/TTS.dmg"
   name "TTS"
