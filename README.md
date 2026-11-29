@@ -14,6 +14,7 @@ brew install geragarazagh/tap/tts
 brew install geragarazagh/tap/holdq
 brew install geragarazagh/tap/hex
 brew install geragarazagh/tap/ocr
+brew install geragarazagh/tap/save-as-markdown
 ```
 
 - [Grids](https://github.com/geragarazagh/grids): grid overlay.
@@ -27,3 +28,4 @@ brew install geragarazagh/tap/ocr
 - [HoldQ](https://github.com/geragarazagh/holdq): quit protection.
 - [#HEX](https://github.com/geragarazagh/hex): color picker.
 - [OCR](https://github.com/geragarazagh/ocr): screen text recognition.
+- [Save as Markdown](https://github.com/geragarazagh/save-as-markdown): Markdown clipper.
