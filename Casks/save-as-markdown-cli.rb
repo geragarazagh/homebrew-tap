@@ -31,11 +31,13 @@ cask "save-as-markdown-cli" do
     "~/Library/Group Containers/4PWXU4KC48.com.geragaraza.SaveAsMarkdown",
   ]
 
-  # Outside /Applications nothing registers the bundle by itself, and brew's install steps cannot reach Launch Services
-  # (`open` there failed with kLSNoExecutableErr, `pluginkit -a` with «Connection invalid»): the first open is the user's.
+  # Outside /Applications nothing registers the bundle by itself, and brew's install steps cannot reach Launch
+  # Services or PlugInKit (measured 2026-12-09): the user opens the app once (the Services helper) and adds the
+  # Safari extension, which opening alone does not register from the Caskroom.
   caveats <<~EOS
-    Save as Markdown has no window. Open it once, then turn its extension on in Safari:
+    Save as Markdown has no window. Open it once, add its Safari extension, then turn it on in Safari:
       open "#{staged_path}/Save as Markdown.app"
+      pluginkit -a "#{staged_path}/Save as Markdown.app/Contents/PlugIns/Save as Markdown Extension.appex"
       save-as-markdown-cli safari-settings
   EOS
 end
