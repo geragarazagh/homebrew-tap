@@ -20,8 +20,8 @@ cask "save-as-markdown-cli" do
   binary "Save as Markdown.app/Contents/MacOS/Save as Markdown", target: "save-as-markdown-cli"
 
   # LaunchServices registers the app's Services helper and Safari extension only once the app has been opened.
-  postflight do
-    system_command "/usr/bin/open", args: ["-g", "#{staged_path}/Save as Markdown.app"]
+  postflight_steps do
+    run "/usr/bin/open", args: ["-g", "{{staged_path}}/Save as Markdown.app"]
   end
 
   uninstall quit: [
