@@ -19,14 +19,19 @@ cask "save-as-markdown-cli" do
 
   binary "Save as Markdown.app/Contents/MacOS/Save as Markdown", target: "save-as-markdown-cli"
 
-  # LaunchServices registers the app's Services helper and Safari extension only once the app has been opened.
+  # Outside /Applications nothing registers the bundle by itself: LaunchServices and PlugInKit are told about the app
+  # and its Safari extension, then one launch registers the Services helper.
   postflight_steps do
+    run "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+        args: ["-f", "-R", "{{staged_path}}/Save as Markdown.app"]
+    run "/usr/bin/pluginkit",
+        args: ["-a", "{{staged_path}}/Save as Markdown.app/Contents/PlugIns/Save as Markdown Extension.appex"]
     run "/usr/bin/open", args: ["-g", "{{staged_path}}/Save as Markdown.app"]
   end
 
-  uninstall quit: [
-    "com.geragaraza.SaveAsMarkdown",
-    "com.geragaraza.SaveAsMarkdown.Service",
+  uninstall signal: [
+    ["TERM", "com.geragaraza.SaveAsMarkdown"],
+    ["TERM", "com.geragaraza.SaveAsMarkdown.Service"],
   ]
 
   zap trash: [
