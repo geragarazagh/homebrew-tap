@@ -1,6 +1,6 @@
 cask "copia" do
-  version "0.5"
-  sha256 "517add5e035aecbb139903fafa5bb37788bf1941e31e419d3397073b24e36477"
+  version "0.6"
+  sha256 "665d6a4b1748bbe3ec044e11588f59695401fab7c3955df1a4d7e00cb87238ce"
 
   url "https://github.com/geragarazagh/copia/releases/download/v#{version}/Copia.dmg"
   name "Copia"
