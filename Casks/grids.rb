@@ -1,6 +1,6 @@
 cask "grids" do
-  version "1.4"
-  sha256 "edee7eb0dc95a502bb27b3f649edc9c8323fb808108cf4a69574e428c37c9258"
+  version "1.5"
+  sha256 "ba678dedfcaf0d68f9a41540dd5d12aa7ab3dcb9a8f1524191811b97b21750b4"
 
   url "https://github.com/geragarazagh/grids/releases/download/v#{version}/Grids.dmg"
   name "Grids"

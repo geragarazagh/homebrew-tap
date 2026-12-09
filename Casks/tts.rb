@@ -1,6 +1,6 @@
 cask "tts" do
-  version "0.10"
-  sha256 "392d2f73b435145a0176eb26b5608969adc610cde45a7e15f042da22d50484fd"
+  version "0.11"
+  sha256 "f324ef3339d1ae5570f4b2e5a843dd43e05f25c703230d3d8bcaf8299b328397"
 
   url "https://github.com/geragarazagh/tts/releases/download/v#{version}/TTS.dmg"
   name "TTS"
@@ -18,6 +18,7 @@ cask "tts" do
 
   app "TTS.app"
   binary "#{appdir}/TTS.app/Contents/Resources/tts", target: "tts"
+  binary "#{appdir}/TTS.app/Contents/MacOS/TTS", target: "tts-cli"
 
   uninstall quit: "com.geragaraza.tts"
 
