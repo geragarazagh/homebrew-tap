@@ -1,6 +1,6 @@
 cask "unwindow-cli" do
-  version "0.1"
-  sha256 "3c29f9a16e507c9412a9b308ce35e6e52491eb3d6179c6a7f77a7c554eb0cfe8"
+  version "0.2"
+  sha256 "ce17b7e1bb157633d73e50fbc874502226913a01657bc8cff65ed140d95cae05"
 
   url "https://github.com/geragarazagh/unwindow-cli/releases/download/v#{version}/Unwindow.dmg"
   name "Unwindow"

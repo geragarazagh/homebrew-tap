@@ -1,6 +1,6 @@
 cask "retyper-cli" do
-  version "0.1"
-  sha256 "07c344c0b7e503573faad5441bc2368927f5f680f95525638b030eb400eb138c"
+  version "0.2"
+  sha256 "6c7dcfc2811df0665eaaa8df88207b7e3ac60e9b6d67dffb58df40d219f89723"
 
   url "https://github.com/geragarazagh/retyper-cli/releases/download/v#{version}/Retyper.dmg"
   name "Retyper"
