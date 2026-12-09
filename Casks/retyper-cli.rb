@@ -19,11 +19,18 @@ cask "retyper-cli" do
 
   binary "Retyper.app/Contents/MacOS/Retyper", target: "retyper-cli"
 
+  # `login off` clears the login item and leaves the app running unwatched; `stop` then quits it (brew's quit
+  # needs System Events, which a terminal may not be allowed to drive).
   uninstall early_script: {
-              executable: "#{staged_path}/Retyper.app/Contents/MacOS/Retyper",
-              args:       ["login", "off"],
+              executable:   "#{staged_path}/Retyper.app/Contents/MacOS/Retyper",
+              args:         ["login", "off"],
+              must_succeed: false,
             },
-            quit:         "com.geragaraza.sourcekey"
+            script:       {
+              executable:   "#{staged_path}/Retyper.app/Contents/MacOS/Retyper",
+              args:         ["stop"],
+              must_succeed: false,
+            }
 
   zap trash: [
     "~/Library/Application Support/Retyper",

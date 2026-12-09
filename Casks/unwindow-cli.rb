@@ -19,11 +19,18 @@ cask "unwindow-cli" do
 
   binary "Unwindow.app/Contents/MacOS/Unwindow", target: "unwindow-cli"
 
+  # `login off` clears the login item and leaves the app running unwatched; `stop` then quits it (brew's quit
+  # needs System Events, which a terminal may not be allowed to drive).
   uninstall early_script: {
-              executable: "#{staged_path}/Unwindow.app/Contents/MacOS/Unwindow",
-              args:       ["login", "off"],
+              executable:   "#{staged_path}/Unwindow.app/Contents/MacOS/Unwindow",
+              args:         ["login", "off"],
+              must_succeed: false,
             },
-            quit:         "com.geragaraza.unwindow"
+            script:       {
+              executable:   "#{staged_path}/Unwindow.app/Contents/MacOS/Unwindow",
+              args:         ["stop"],
+              must_succeed: false,
+            }
 
   zap trash: "~/Library/Preferences/com.geragaraza.unwindow.plist"
 

@@ -19,11 +19,18 @@ cask "stt-cli" do
 
   binary "STT.app/Contents/MacOS/STT", target: "stt-cli"
 
+  # `login off` clears the login item and leaves the app running unwatched; `stop` then quits it (brew's quit
+  # needs System Events, which a terminal may not be allowed to drive).
   uninstall early_script: {
-              executable: "#{staged_path}/STT.app/Contents/MacOS/STT",
-              args:       ["login", "off"],
+              executable:   "#{staged_path}/STT.app/Contents/MacOS/STT",
+              args:         ["login", "off"],
+              must_succeed: false,
             },
-            quit:         "com.geragaraza.stt"
+            script:       {
+              executable:   "#{staged_path}/STT.app/Contents/MacOS/STT",
+              args:         ["stop"],
+              must_succeed: false,
+            }
 
   zap trash: [
     "~/Library/Application Support/STT",

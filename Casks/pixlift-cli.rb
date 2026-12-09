@@ -19,11 +19,18 @@ cask "pixlift-cli" do
 
   binary "Pixlift.app/Contents/MacOS/Pixlift", target: "pixlift-cli"
 
+  # `login off` clears the login item and leaves the app running unwatched; `stop` then quits it (brew's quit
+  # needs System Events, which a terminal may not be allowed to drive).
   uninstall early_script: {
-              executable: "#{staged_path}/Pixlift.app/Contents/MacOS/Pixlift",
-              args:       ["login", "off"],
+              executable:   "#{staged_path}/Pixlift.app/Contents/MacOS/Pixlift",
+              args:         ["login", "off"],
+              must_succeed: false,
             },
-            quit:         "com.geragaraza.pixlift"
+            script:       {
+              executable:   "#{staged_path}/Pixlift.app/Contents/MacOS/Pixlift",
+              args:         ["stop"],
+              must_succeed: false,
+            }
 
   zap trash: [
     "~/Library/Application Support/Pixlift",

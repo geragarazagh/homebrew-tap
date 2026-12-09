@@ -19,11 +19,18 @@ cask "fully-cli" do
 
   binary "Fully.app/Contents/MacOS/Fully", target: "fully-cli"
 
+  # `login off` clears the login item and leaves the app running unwatched; `stop` then quits it (brew's quit
+  # needs System Events, which a terminal may not be allowed to drive).
   uninstall early_script: {
-              executable: "#{staged_path}/Fully.app/Contents/MacOS/Fully",
-              args:       ["login", "off"],
+              executable:   "#{staged_path}/Fully.app/Contents/MacOS/Fully",
+              args:         ["login", "off"],
+              must_succeed: false,
             },
-            quit:         "com.geragaraza.fully"
+            script:       {
+              executable:   "#{staged_path}/Fully.app/Contents/MacOS/Fully",
+              args:         ["stop"],
+              must_succeed: false,
+            }
 
   zap trash: "~/Library/Preferences/com.geragaraza.fully.plist"
 
