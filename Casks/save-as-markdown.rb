@@ -13,6 +13,7 @@ cask "save-as-markdown" do
   end
 
   auto_updates true
+  conflicts_with cask: "save-as-markdown-cli"
   depends_on arch: :arm64
   depends_on macos: :ventura
 

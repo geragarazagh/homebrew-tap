@@ -13,6 +13,7 @@ cask "retyper" do
   end
 
   auto_updates true
+  conflicts_with cask: "retyper-cli"
   depends_on arch: :arm64
   depends_on macos: :ventura
 
