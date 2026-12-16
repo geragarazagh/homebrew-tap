@@ -25,6 +25,8 @@ brew install geragarazagh/tap/save-as-markdown
 brew install geragarazagh/tap/save-as-markdown-cli
 ```
 
+An app or its CLI edition, not both: they replace each other.
+
 - [Grids](https://github.com/geragarazagh/grids): grid overlay.
 - [STT](https://github.com/geragarazagh/stt): dictation.
 - [STT CLI](https://github.com/geragarazagh/stt-cli): dictation with no window.
