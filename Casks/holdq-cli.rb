@@ -1,6 +1,6 @@
 cask "holdq-cli" do
-  version "0.3"
-  sha256 "e36ab1cba477fb221cf2e77b97faa75299b0575501423fb54216d0d55e504968"
+  version "0.4"
+  sha256 "1e49cf5620435daee666727eee875a36c801ac3e8a1d1c221139c0f685c3c476"
 
   url "https://github.com/geragarazagh/holdq-cli/releases/download/v#{version}/HoldQ.dmg"
   name "HoldQ"
