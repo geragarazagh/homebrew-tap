@@ -4,6 +4,7 @@ Mac apps by [Herman Harazha](https://geragaraza.com/apps/).
 
 ```sh
 brew install geragarazagh/tap/grids
+brew install geragarazagh/tap/ambo
 brew install geragarazagh/tap/stt
 brew install geragarazagh/tap/stt-cli
 brew install geragarazagh/tap/copia
@@ -28,6 +29,7 @@ brew install geragarazagh/tap/save-as-markdown-cli
 An app or its CLI edition, not both: they replace each other.
 
 - [Grids](https://github.com/geragarazagh/grids): grid overlay.
+- [Ambo](https://github.com/geragarazagh/ambo): GUI for coding agents.
 - [STT](https://github.com/geragarazagh/stt): dictation.
 - [STT CLI](https://github.com/geragarazagh/stt-cli): dictation with no window.
 - [Copia](https://github.com/geragarazagh/copia): clipboard manager.
