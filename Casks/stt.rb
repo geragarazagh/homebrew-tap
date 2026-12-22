@@ -24,7 +24,7 @@ cask "stt" do
 
   zap launchctl: "com.geragaraza.stt.login",
       trash:     [
-                   "~/Library/Application Support/STT",
-                   "~/Library/Preferences/com.geragaraza.stt.plist",
-                 ]
+        "~/Library/Application Support/STT",
+        "~/Library/Preferences/com.geragaraza.stt.plist",
+      ]
 end

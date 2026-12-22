@@ -24,8 +24,8 @@ cask "pixlift" do
 
   zap launchctl: "com.geragaraza.pixlift.login",
       trash:     [
-                   "~/Library/Application Support/Pixlift",
-                   "~/Library/Caches/com.geragaraza.pixlift",
-                   "~/Library/Preferences/com.geragaraza.pixlift.plist",
-                 ]
+        "~/Library/Application Support/Pixlift",
+        "~/Library/Caches/com.geragaraza.pixlift",
+        "~/Library/Preferences/com.geragaraza.pixlift.plist",
+      ]
 end

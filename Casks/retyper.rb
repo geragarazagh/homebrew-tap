@@ -24,8 +24,8 @@ cask "retyper" do
 
   zap launchctl: "com.geragaraza.sourcekey.login",
       trash:     [
-                   "~/Library/Application Support/Retyper",
-                   "~/Library/Application Support/SourceKey",
-                   "~/Library/Preferences/com.geragaraza.sourcekey.plist",
-                 ]
+        "~/Library/Application Support/Retyper",
+        "~/Library/Application Support/SourceKey",
+        "~/Library/Preferences/com.geragaraza.sourcekey.plist",
+      ]
 end
