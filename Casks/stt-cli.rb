@@ -1,6 +1,6 @@
 cask "stt-cli" do
-  version "0.2"
-  sha256 "b0d6334b4e1b8b797059ee86697c2bdf1b3510fb7c7d3506aeb0e21beee0afb7"
+  version "0.3"
+  sha256 "3c277598c163d6af0c42e027989f10f60db5b79ce98ee8f2a49c236d97a84b89"
 
   url "https://github.com/geragarazagh/stt-cli/releases/download/v#{version}/STT.dmg"
   name "STT"
@@ -40,7 +40,8 @@ cask "stt-cli" do
   caveats <<~EOS
     STT has no window. Start it and open it at login:
       stt-cli start
-      stt-cli model whisper
+      stt-cli models
+      stt-cli model NAME
       stt-cli login on
 
     After `brew upgrade --greedy`, run `stt-cli login on` again.
