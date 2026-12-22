@@ -39,5 +39,7 @@ cask "save-as-markdown-cli" do
       open "#{staged_path}/Save as Markdown.app"
       pluginkit -a "#{staged_path}/Save as Markdown.app/Contents/PlugIns/Save as Markdown Extension.appex"
       save-as-markdown-cli safari-settings
+
+    After `brew upgrade --greedy`, which moves the app, do the same again.
   EOS
 end

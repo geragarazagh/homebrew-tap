@@ -44,6 +44,8 @@ cask "stt-cli" do
       stt-cli model NAME
       stt-cli login on
 
+    macOS asks for the microphone and for Accessibility; dictation needs both.
+
     After `brew upgrade --greedy`, run `stt-cli login on` again.
   EOS
 end
