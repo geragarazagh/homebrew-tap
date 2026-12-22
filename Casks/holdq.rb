@@ -22,5 +22,6 @@ cask "holdq" do
 
   uninstall quit: "com.geragaraza.holdq"
 
-  zap trash: "~/Library/Preferences/com.geragaraza.holdq.plist"
+  zap launchctl: "com.geragaraza.holdq.login",
+      trash:     "~/Library/Preferences/com.geragaraza.holdq.plist"
 end

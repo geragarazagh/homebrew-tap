@@ -22,8 +22,9 @@ cask "stt" do
 
   uninstall quit: "com.geragaraza.stt"
 
-  zap trash: [
-    "~/Library/Application Support/STT",
-    "~/Library/Preferences/com.geragaraza.stt.plist",
-  ]
+  zap launchctl: "com.geragaraza.stt.login",
+      trash:     [
+                   "~/Library/Application Support/STT",
+                   "~/Library/Preferences/com.geragaraza.stt.plist",
+                 ]
 end

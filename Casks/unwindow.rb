@@ -22,5 +22,6 @@ cask "unwindow" do
 
   uninstall quit: "com.geragaraza.unwindow"
 
-  zap trash: "~/Library/Preferences/com.geragaraza.unwindow.plist"
+  zap launchctl: "com.geragaraza.unwindow.login",
+      trash:     "~/Library/Preferences/com.geragaraza.unwindow.plist"
 end

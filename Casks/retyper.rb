@@ -22,9 +22,10 @@ cask "retyper" do
 
   uninstall quit: "com.geragaraza.sourcekey"
 
-  zap trash: [
-    "~/Library/Application Support/Retyper",
-    "~/Library/Application Support/SourceKey",
-    "~/Library/Preferences/com.geragaraza.sourcekey.plist",
-  ]
+  zap launchctl: "com.geragaraza.sourcekey.login",
+      trash:     [
+                   "~/Library/Application Support/Retyper",
+                   "~/Library/Application Support/SourceKey",
+                   "~/Library/Preferences/com.geragaraza.sourcekey.plist",
+                 ]
 end

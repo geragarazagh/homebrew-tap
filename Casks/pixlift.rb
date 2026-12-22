@@ -22,8 +22,10 @@ cask "pixlift" do
 
   uninstall quit: "com.geragaraza.pixlift"
 
-  zap trash: [
-    "~/Library/Caches/com.geragaraza.pixlift",
-    "~/Library/Preferences/com.geragaraza.pixlift.plist",
-  ]
+  zap launchctl: "com.geragaraza.pixlift.login",
+      trash:     [
+                   "~/Library/Application Support/Pixlift",
+                   "~/Library/Caches/com.geragaraza.pixlift",
+                   "~/Library/Preferences/com.geragaraza.pixlift.plist",
+                 ]
 end
