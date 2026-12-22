@@ -26,7 +26,7 @@ brew install geragarazagh/tap/save-as-markdown
 brew install geragarazagh/tap/save-as-markdown-cli
 ```
 
-An app or its CLI edition, not both: they replace each other.
+An app or its CLI edition, not both: uninstall the one before installing the other.
 
 - [Grids](https://github.com/geragarazagh/grids): grid overlay.
 - [Ambo](https://github.com/geragarazagh/ambo): GUI for coding agents.
