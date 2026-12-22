@@ -1,6 +1,6 @@
 cask "merum" do
-  version "0.8"
-  sha256 "d83a4df4379e6f16e87224f8436cce86255a8807dda59ef9912f9176bb33e197"
+  version "0.9"
+  sha256 "2d7631a57c4a304742b5ce6d736f39bd50f59ba48b29a41895d11e3f4317b9c4"
 
   url "https://github.com/geragarazagh/merum/releases/download/v#{version}/Merum.dmg"
   name "Merum"
