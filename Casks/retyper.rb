@@ -1,6 +1,6 @@
 cask "retyper" do
-  version "0.7"
-  sha256 "b3dad2a1d4dee047c56521af395772b1e5a5a820f5b503c25ab578dc4146e82c"
+  version "0.8"
+  sha256 "ac2a3b1a321cc8c1bb22023567f38a3079b4207d843e20e6f72d58dec3697f77"
 
   url "https://github.com/geragarazagh/retyper/releases/download/v#{version}/Retyper.dmg"
   name "Retyper"
