@@ -1,6 +1,6 @@
 cask "stt" do
-  version "0.15"
-  sha256 "37e415c58e63cb02477eb186a3560ac382ab4039992824fe232ab81eef97af3e"
+  version "0.16"
+  sha256 "6998f41d0f2ea0e891d624f82dbd83b134c1d36e1faa32b56d3c76c85162ac9b"
 
   url "https://github.com/geragarazagh/stt/releases/download/v#{version}/STT.dmg"
   name "STT"
