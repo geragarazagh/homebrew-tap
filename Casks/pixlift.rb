@@ -1,6 +1,6 @@
 cask "pixlift" do
-  version "0.6"
-  sha256 "cac4434c598da6b9816c16d191876a78701e580609390bdb32d59af1bb4e7fad"
+  version "0.7"
+  sha256 "4847c5458d7aaf015d57823d7610f3550ff86783a57fd5c71664ec4efa5cf4d9"
 
   url "https://github.com/geragarazagh/pixlift/releases/download/v#{version}/Pixlift.dmg"
   name "Pixlift"
