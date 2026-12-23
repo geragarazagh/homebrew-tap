@@ -1,6 +1,6 @@
 cask "save-as-markdown-cli" do
-  version "0.3"
-  sha256 "d88640b92a98863a0cd92f163e042b8827b946938e69d8e5c442850f7013a6b2"
+  version "0.4"
+  sha256 "569c51b7abae6032878417f89596c23ac93ae406f69e8440008fa04eeb191be8"
 
   url "https://github.com/geragarazagh/save-as-markdown-cli/releases/download/v#{version}/SaveAsMarkdown.dmg"
   name "Save as Markdown"
