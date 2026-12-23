@@ -1,6 +1,6 @@
 cask "stt-cli" do
-  version "0.4"
-  sha256 "35f42a876aa0e9b3658af4c5b7db1d04cea66af844e61d29d036386af2c48e5b"
+  version "0.5"
+  sha256 "44b6a420b6bc2bba75bd54da394ddd80d79b8218280adc88f63398d8a841e380"
 
   url "https://github.com/geragarazagh/stt-cli/releases/download/v#{version}/STT.dmg"
   name "STT"
