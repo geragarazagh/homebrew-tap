@@ -1,6 +1,6 @@
 cask "pixlift-cli" do
-  version "0.3"
-  sha256 "131fe0de90777a00251b29812b2c606a802ccbf7f4e43797fc9a74048b1b8c8a"
+  version "0.4"
+  sha256 "a63c92c3d42be758858893a15cd8b6b92cffb064f741b51c7d4d838ae8c8f259"
 
   url "https://github.com/geragarazagh/pixlift-cli/releases/download/v#{version}/Pixlift.dmg"
   name "Pixlift"
