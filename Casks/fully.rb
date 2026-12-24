@@ -1,6 +1,6 @@
 cask "fully" do
-  version "0.4"
-  sha256 "05c869b966c67913d14b63661e7e755b890bdfd3f4feb3602a40109f3a5282cc"
+  version "0.5"
+  sha256 "1a737c6a34728bca77b9dd04a8ed351f0436ea43e56c49765fad820ecef115e6"
 
   url "https://github.com/geragarazagh/fully/releases/download/v#{version}/Fully.dmg"
   name "Fully"
