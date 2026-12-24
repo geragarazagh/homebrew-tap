@@ -1,6 +1,6 @@
 cask "fully-cli" do
-  version "0.3"
-  sha256 "8443cd38c13462800af7ca661ea6a3d5262be2dc5aa1b7a2aba5d2820fbac652"
+  version "0.4"
+  sha256 "5085956208e4f4e88760383650b5f51211961ff1bc2eba7d2b481fe3306833f6"
 
   url "https://github.com/geragarazagh/fully-cli/releases/download/v#{version}/Fully.dmg"
   name "Fully"
