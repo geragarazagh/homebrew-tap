@@ -1,6 +1,6 @@
 cask "hex" do
-  version "0.5"
-  sha256 "08d8d381fc0f86f5dda8722c4174efd4361e1b459f21b981979f15d285cadc23"
+  version "0.6"
+  sha256 "640a6e67196d7300b4ecbd4551d9603d996a73e11a53ab23d290134b98a57c08"
 
   url "https://github.com/geragarazagh/hex/releases/download/v#{version}/HEX.dmg"
   name "#HEX"
