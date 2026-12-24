@@ -1,6 +1,6 @@
 cask "unwindow" do
-  version "0.3"
-  sha256 "8f35d3b16103de2d40a86813ae6308858bc7427a1ef129f42902410a122363a3"
+  version "0.4"
+  sha256 "8107d71a2e1eece5bf4d632d535e150a179c2a8f64a8cca843d1c7391bcca053"
 
   url "https://github.com/geragarazagh/unwindow/releases/download/v#{version}/Unwindow.dmg"
   name "Unwindow"
