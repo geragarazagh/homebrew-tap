@@ -1,6 +1,6 @@
 cask "ambo" do
-  version "0.2"
-  sha256 "ba57c26618084bf0d1fa639a18986fed78f970f87e6d5ae7328fb8941b7b0563"
+  version "0.3"
+  sha256 "7fe2513ed27599298376dd0fb3cec5281d597c3dce9ee89ebb409f0c82acbca3"
 
   url "https://github.com/geragarazagh/ambo/releases/download/v#{version}/Ambo.dmg"
   name "Ambo"
