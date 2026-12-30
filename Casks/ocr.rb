@@ -1,6 +1,6 @@
 cask "ocr" do
-  version "0.8"
-  sha256 "ac87e3f51da2e1180bd569b8e6920bbe2bc16681fbee5c4b379ab36c81e278e6"
+  version "0.9"
+  sha256 "9297479232d6a5d5df30982e360d4b55f57810b4b6d46275b2f6c75e3ef8ec3f"
 
   url "https://github.com/geragarazagh/ocr/releases/download/v#{version}/OCR.dmg"
   name "OCR"
