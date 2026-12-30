@@ -7,6 +7,8 @@ brew install geragarazagh/tap/grids
 brew install geragarazagh/tap/ambo
 brew install geragarazagh/tap/stt
 brew install geragarazagh/tap/stt-cli
+brew install geragarazagh/tap/vidimus
+brew install geragarazagh/tap/canticum
 brew install geragarazagh/tap/copia
 brew install geragarazagh/tap/pixlift
 brew install geragarazagh/tap/pixlift-cli
@@ -32,6 +34,8 @@ An app or its CLI edition, not both: uninstall the one before installing the oth
 - [Ambo](https://github.com/geragarazagh/ambo): GUI for coding agents.
 - [STT](https://github.com/geragarazagh/stt): dictation.
 - [STT CLI](https://github.com/geragarazagh/stt-cli): dictation with no window.
+- [Vidimus](https://github.com/geragarazagh/vidimus): YouTube client.
+- [Canticum](https://github.com/geragarazagh/canticum): YouTube Music client.
 - [Copia](https://github.com/geragarazagh/copia): clipboard manager.
 - [Pixlift](https://github.com/geragarazagh/pixlift): screenshots and screen recording.
 - [Pixlift CLI](https://github.com/geragarazagh/pixlift-cli): screenshots and screen recording with no window.
