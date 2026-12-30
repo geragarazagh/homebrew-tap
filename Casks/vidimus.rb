@@ -1,6 +1,6 @@
 cask "vidimus" do
-  version "0.1"
-  sha256 "aae2ffb0fa5c6a8fdc345bca189523ef37c247e8dd4ef628eb9e84a3b3f436d6"
+  version "0.2"
+  sha256 "636c2663e415d4c9a13dbd6bbc03ccd0b3b6239deb3efd4c29b641a625461d58"
 
   url "https://github.com/geragarazagh/vidimus/releases/download/v#{version}/Vidimus.dmg"
   name "Vidimus"
