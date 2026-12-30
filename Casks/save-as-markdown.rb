@@ -1,6 +1,6 @@
 cask "save-as-markdown" do
-  version "0.5"
-  sha256 "6739dd61c6d5b6003e1beffc9a03a2cd3e5c4eed026a8e9976e16f8a96eb0fd1"
+  version "0.6"
+  sha256 "d55f8554320fed14a0ca53b23a14c1c6adab19791ffdbf95029db88f266cfe06"
 
   url "https://github.com/geragarazagh/save-as-markdown/releases/download/v#{version}/SaveAsMarkdown.dmg"
   name "Save as Markdown"
